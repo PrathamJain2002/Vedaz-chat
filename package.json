@@ -1,0 +1,16 @@
+{
+  "name": "vedaz-chatbot",
+  "version": "1.0.0",
+  "description": "Real-time 1:1 chat app with React Native and Node.js",
+  "main": "index.js",
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:mobile": "cd mobile && npm start",
+    "install:all": "npm install && cd server && npm install && cd ../mobile && npm install",
+    "build:server": "cd server && npm run build",
+    "build:mobile": "cd mobile && npm run build"
+  },
+  "keywords": ["chat", "react-native", "nodejs", "socket.io", "real-time"],
+  "author": "Your Name",
+  "license": "MIT"
+}
